@@ -1,19 +1,9 @@
 ### Hola, soy Agustín 👋
 
-Full-stack developer enfocado en llevar proyectos propios a producción real. Cursando las últimas materias de la Licenciatura en Sistemas (UNLP) — ya con el título de Analista Programador Universitario.
+Forward Deployed Engineer enfocado en llevar proyectos propios a producción real. Cursando las últimas materias de la Licenciatura en Sistemas (UNLP) — ya con el título de Analista Programador Universitario.
 
 
 ---
-
-### 🚀 Proyectos destacados
-
-**[Facturón](https://facturon.com.ar)** — herramienta pública argentina que detecta si la promoción de tu plan de internet/celular venció y qué alternativas más baratas existen. Integra datos de múltiples proveedores mediante scraping asincrónico y está desplegada en producción con infraestructura cloud (Docker + nginx, detrás de Cloudflare). +2.000 visitantes únicos y ~20.000 requests en 30 días.
-`Python` `FastAPI` `PostgreSQL` `Redis` `Playwright` `React` `TypeScript` `Docker`
-
-**[gestionNHP](https://github.com/agustindinardi/gestionNHP)** — sistema full-stack para la gestión de impresoras y repuestos, con autenticación multi-tenant vía Row Level Security. En producción y mantenimiento activo desde feb. 2026.
-`Next.js` `React` `TypeScript` `Supabase` `PostgreSQL`
-
-**[Tesina — Ingeniería de Prompts Eficiente](https://github.com/agustindinardi/tesina_prompt_engineering)** — investigación sobre optimización del uso de tokens en LLMs: diseño de una métrica propia de eficiencia y evaluación de distintas técnicas de prompting con evaluación automática y humana.
 
 ---
 
