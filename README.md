@@ -1,7 +1,6 @@
 ### Hola, soy Agustín 👋
 
-Forward Deployed Engineer enfocado en llevar proyectos propios a producción real. Cursando las últimas materias de la Licenciatura en Sistemas (UNLP) — ya con el título de Analista Programador Universitario.
-
+Forward Deployed Engineer enfocado en llevar proyectos propios a producción real. Licenciado en Sistemas (UNLP) 
 
 ---
 
