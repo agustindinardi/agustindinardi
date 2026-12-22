@@ -4,8 +4,6 @@ Forward Deployed Engineer enfocado en llevar proyectos propios a producción rea
 
 ---
 
----
-
 ### 🛠️ Stack Tecnológico
 
 **💻 Lenguajes**
